@@ -64,9 +64,11 @@ public final class CurrencyUtils {
     map.put("BAM", new Currency("BAM", "KM", null, ".", ",", 2, FLAG_SPACE_BETWEEN));
     map.put("BDT", new Currency("BDT", "৳", null, ",", ".", 2, FLAG_SYMBOL_LEFT | FLAG_SPACE_BETWEEN));
     map.put("BGN", new Currency("BGN", "лв.", null, " ", ",", 2, FLAG_SPACE_BETWEEN));
+    map.put("BHD", new Currency("BHD", "د.ب.‏", null, ",", ".", 3, FLAG_SYMBOL_LEFT | FLAG_SPACE_BETWEEN));
     map.put("BND", new Currency("BND", "$", null, ".", ",", 2, FLAG_SYMBOL_LEFT));
     map.put("BOB", new Currency("BOB", "Bs", null, ".", ",", 2, FLAG_SYMBOL_LEFT | FLAG_SPACE_BETWEEN));
     map.put("BRL", new Currency("R$", "R$", null, ".", ",", 2, FLAG_SYMBOL_LEFT | FLAG_SPACE_BETWEEN));
+    map.put("BYN", new Currency("BYN", "BYN", null, " ", ",", 2, FLAG_SPACE_BETWEEN));
     map.put("CAD", new Currency("CA$", "$", null, ",", ".", 2, FLAG_SYMBOL_LEFT));
     map.put("CHF", new Currency("CHF", "CHF", null, "'", ".", 2, FLAG_SPACE_BETWEEN));
     map.put("CLP", new Currency("CLP", "$", null, ".", ",", 0, FLAG_SYMBOL_LEFT | FLAG_SPACE_BETWEEN));
@@ -78,9 +80,11 @@ public final class CurrencyUtils {
     map.put("DOP", new Currency("DOP", "$", null, ",", ".", 2, FLAG_SYMBOL_LEFT));
     map.put("DZD", new Currency("DZD", "د.ج.‏", null, ",", ".", 2, FLAG_SYMBOL_LEFT | FLAG_SPACE_BETWEEN));
     map.put("EGP", new Currency("EGP", "ج.م.‏", null, ",", ".", 2, FLAG_SYMBOL_LEFT | FLAG_SPACE_BETWEEN));
+    map.put("ETB", new Currency("ETB", "ብር", null, ",", ".", 2, FLAG_SYMBOL_LEFT));
     map.put("EUR", new Currency("€", "€", null, " ", ",", 2, FLAG_SPACE_BETWEEN));
     map.put("GBP", new Currency("£", "£", null, ",", ".", 2, FLAG_SYMBOL_LEFT));
     map.put("GEL", new Currency("GEL", "GEL", null, " ", ",", 2, FLAG_SPACE_BETWEEN));
+    map.put("GHS", new Currency("GHS", "GHS", null, ",", ".", 2, FLAG_SYMBOL_LEFT));
     map.put("GTQ", new Currency("GTQ", "Q", null, ",", ".", 2, FLAG_SYMBOL_LEFT));
     map.put("HKD", new Currency("HK$", "$", null, ",", ".", 2, FLAG_SYMBOL_LEFT));
     map.put("HNL", new Currency("HNL", "L", null, ",", ".", 2, FLAG_SYMBOL_LEFT | FLAG_SPACE_BETWEEN));
@@ -89,8 +93,11 @@ public final class CurrencyUtils {
     map.put("IDR", new Currency("IDR", "Rp", null, ".", ",", 2, FLAG_SYMBOL_LEFT));
     map.put("ILS", new Currency("₪", "₪", null, ",", ".", 2, FLAG_SYMBOL_LEFT | FLAG_SPACE_BETWEEN));
     map.put("INR", new Currency("₹", "₹", null, ",", ".", 2, FLAG_SYMBOL_LEFT));
+    map.put("IQD", new Currency("IQD", "د.ع.‏", null, ",", ".", 3, FLAG_SYMBOL_LEFT | FLAG_SPACE_BETWEEN));
+    map.put("IRR", new Currency("IRR", "ريال", null, ",", ".", 2, FLAG_SPACE_BETWEEN));
     map.put("ISK", new Currency("ISK", "kr", null, ".", ",", 0, FLAG_SPACE_BETWEEN));
     map.put("JMD", new Currency("JMD", "$", null, ",", ".", 2, FLAG_SYMBOL_LEFT));
+    map.put("JOD", new Currency("JOD", "JOD", null, ",", ".", 3, FLAG_SYMBOL_LEFT));
     map.put("JPY", new Currency("¥", "￥", "¥", ",", ".", 0, FLAG_SYMBOL_LEFT));
     map.put("KES", new Currency("KES", "Ksh", null, ",", ".", 2, FLAG_SYMBOL_LEFT));
     map.put("KGS", new Currency("KGS", "KGS", null, " ", ",", 2, FLAG_SPACE_BETWEEN));
@@ -100,7 +107,9 @@ public final class CurrencyUtils {
     map.put("LKR", new Currency("LKR", "රු.", "₨", ",", ".", 2, FLAG_SYMBOL_LEFT | FLAG_SPACE_BETWEEN));
     map.put("MAD", new Currency("MAD", "د.م.‏", null, ",", ".", 2, FLAG_SYMBOL_LEFT | FLAG_SPACE_BETWEEN));
     map.put("MDL", new Currency("MDL", "MDL", null, ",", ".", 2, FLAG_SPACE_BETWEEN));
+    map.put("MMK", new Currency("MMK", "MMK", null, ",", ".", 2, FLAG_SYMBOL_LEFT));
     map.put("MNT", new Currency("MNT", "MNT", null, " ", ",", 2, FLAG_SYMBOL_LEFT));
+    map.put("MOP", new Currency("MOP", "MOP", null, ",", ".", 2, FLAG_SYMBOL_LEFT));
     map.put("MUR", new Currency("MUR", "MUR", null, ",", ".", 2, FLAG_SYMBOL_LEFT));
     map.put("MVR", new Currency("MVR", "MVR", null, ",", ".", 2, FLAG_SPACE_BETWEEN));
     map.put("MXN", new Currency("MX$", "$", null, ",", ".", 2, FLAG_SYMBOL_LEFT));
@@ -124,6 +133,7 @@ public final class CurrencyUtils {
     map.put("SAR", new Currency("SAR", "ر.س.‏", "﷼", ",", ".", 2, FLAG_SYMBOL_LEFT | FLAG_SPACE_BETWEEN));
     map.put("SEK", new Currency("SEK", "kr", null, ".", ",", 2, FLAG_SPACE_BETWEEN));
     map.put("SGD", new Currency("SGD", "$", null, ",", ".", 2, FLAG_SYMBOL_LEFT));
+    map.put("SYP", new Currency("SYP", "ل.س.‏", null, ",", ".", 2, FLAG_SYMBOL_LEFT | FLAG_SPACE_BETWEEN));
     map.put("THB", new Currency("฿", "฿", null, ",", ".", 2, FLAG_SYMBOL_LEFT));
     map.put("TJS", new Currency("TJS", "TJS", null, " ", ",", 2, FLAG_SPACE_BETWEEN));
     map.put("TRY", new Currency("TRY", "TL", null, ".", ",", 2, FLAG_SPACE_BETWEEN));
